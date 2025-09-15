@@ -13734,6 +13734,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-native-nitro-modules@npm:^0.29.6":
+  version: 0.29.6
+  resolution: "react-native-nitro-modules@npm:0.29.6"
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 3a11d79aca124fb03462b90a6b75056d423fcbcc51312e62196143e71c259c7cb56692bca35b5d22c8a7d7dbb769843698c3b1e0727f58a1daf90114351368b1
+  languageName: node
+  linkType: hard
+
 "react-native-nitro-sound-example@workspace:example":
   version: 0.0.0-use.local
   resolution: "react-native-nitro-sound-example@workspace:example"
@@ -13758,7 +13768,8 @@ __metadata:
     react-native: ^0.81.0
     react-native-builder-bob: ^0.40.12
     react-native-monorepo-config: ^0.1.9
-    react-native-nitro-modules: ^0.29.3
+    react-native-nitro-modules: ^0.29.6
+    react-native-nitro-sound: ^0.2.5
     react-native-video: ^6.16.1
     react-native-web: ^0.20.0
     url-loader: ^4.1.1
@@ -13768,9 +13779,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"react-native-nitro-sound@workspace:.":
+"react-native-nitro-sound2@workspace:.":
   version: 0.0.0-use.local
-  resolution: "react-native-nitro-sound@workspace:."
+  resolution: "react-native-nitro-sound2@workspace:."
   dependencies:
     "@commitlint/cli": ^19.6.1
     "@commitlint/config-conventional": ^19.6.0
@@ -13807,6 +13818,19 @@ __metadata:
     react-native-nitro-modules: "*"
   languageName: unknown
   linkType: soft
+
+"react-native-nitro-sound@npm:^0.2.5":
+  version: 0.2.5
+  resolution: "react-native-nitro-sound@npm:0.2.5"
+  dependencies:
+    "@react-native-community/slider": ^5.0.1
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+    react-native-nitro-modules: "*"
+  checksum: 858ea4d0e55e4b4fc26ddbc3ba407335081cb37a84a7ae070a72ca141f7e3a78baa90c38df512e923261d6d365d74ee66395e92cd4885e4537a09ea10152c76f
+  languageName: node
+  linkType: hard
 
 "react-native-video@npm:^6.16.1":
   version: 6.16.1

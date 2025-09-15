@@ -9,7 +9,7 @@ import {
   ScrollView,
 } from 'react-native';
 import { useEffect, useRef } from 'react';
-import { createSound } from '../../src';
+import { createSound } from 'react-native-nitro-sound';
 
 const TEST_AUDIO_URLS = [
   'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',

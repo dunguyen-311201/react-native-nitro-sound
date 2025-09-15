@@ -16,7 +16,7 @@ import {
   AudioEncoderAndroidType,
   AudioSourceAndroidType,
   AVEncoderAudioQualityIOSType,
-} from '../../../src';
+} from 'react-native-nitro-sound';
 
 export function SoundHookScreen({ onBack }: { onBack: () => void }) {
   const [recordingPath, setRecordingPath] = useState('');
@@ -125,8 +125,9 @@ export function SoundHookScreen({ onBack }: { onBack: () => void }) {
       setIsPlayLoading(true);
       const pathToPlay =
         Platform.OS === 'web' && recordingPath === 'recording_in_progress'
-          ? undefined
-          : recordingPath || undefined;
+          ? 'https://vnso-zn-15-tf-a128-z3.zmdcdn.me/7be7ddace3d55978db45aab65b4f2012?authen=exp=1758126107~acl=/7be7ddace3d55978db45aab65b4f2012*~hmac=6cc05cf29175effc5a1be47c03a45ad2'
+          : recordingPath ||
+            'https://vnso-zn-15-tf-a128-z3.zmdcdn.me/7be7ddace3d55978db45aab65b4f2012?authen=exp=1758126107~acl=/7be7ddace3d55978db45aab65b4f2012*~hmac=6cc05cf29175effc5a1be47c03a45ad2';
       await startPlayer(pathToPlay);
       await setVolumeApi(volume);
       await setPlaybackSpeedApi(speed);
